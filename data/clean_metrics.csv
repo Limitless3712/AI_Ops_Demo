@@ -1,4 +1,4 @@
-date,incidents,mttr_min,decision_latency_min
-2025-10-12,3,45,12
-2025-10-13,2,30,9
-2025-10-14,4,55,15
+date,incidents,mttr_min,decision_latency_min,avg_minutes
+2025-10-12,3,45,12,28
+2025-10-13,2,30,9,19
+2025-10-14,4,55,15,35
